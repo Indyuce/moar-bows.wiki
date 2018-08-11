@@ -1,5 +1,5 @@
 ***
-## Welcome to the MoarBows documentation!
+### Welcome to the MoarBows documentation!
 ***
 
 Under construction.
