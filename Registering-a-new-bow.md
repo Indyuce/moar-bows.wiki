@@ -99,6 +99,6 @@ There is an util called MoarBowsUtils you can use to get a formatted crafting re
 
 Once you created a new instance of MoarBow, use the MoarBow#register(boolean) method to register your bow. If the boolean arg is set to true, MoarBows will display a message in the console when the bow is being registered.
 
-There you go, now head to plugin.yml and make sure your plugin has MoarBows as dependency, so it loads after MoarBows! \Export your project, and you're good to go.\
+There you go, now head to plugin.yml and make sure your plugin has MoarBows as dependency, so it loads after MoarBows!\Export your project, and you're good to go.\
 The bow you created just behave as a default bow. This means you can edit its values in the bows.yml once it's registered.
 Keep in mind you'll have to register the bow each time the server starts, because MoarBows doesn't store anywhere data about non-default bows! However this doesn't mean the bows.yml data of your bow will be gone when your server goes off, as long as the bow still has the same bow ID!
