@@ -1,2 +1,2 @@
 ## Getting the MoarBow instance from an item
-Use `MoarBow#get(ItemStack)` to get the `MoarBow` instance corresponding to the bow given as argument if the item is a custom bow. It returns `null` if the bow is not a custom bow.
+Use `MoarBow.get(ItemStack)` to get the `MoarBow` instance corresponding to the bow given as argument if the item is a custom bow. Since it returns a null value if the bow is not a custom bow, you can use `MoarBow.get(ItemStack) != null` to check if an item is a custom bow.
