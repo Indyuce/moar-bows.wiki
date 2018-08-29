@@ -57,4 +57,4 @@ public void onLoad() {
 }
 ```
 
-There you go, now head to plugin.yml and make sure your plugin has MoarBows as (soft) dependency, so it loads after MoarBows! You should be good to go. The bow you created now behaves as a default bow. This means you can edit its values in the bows.yml config file once it's registered.
+There you go, now head to plugin.yml and make sure your plugin has MoarBows as (soft) dependency so it loads after MoarBows. You should be good to go. The bow you created now behaves as a default bow. This means you can edit its values in the bows.yml config file once it's registered.
