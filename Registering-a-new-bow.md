@@ -9,18 +9,18 @@ public class New_Bowextends MoarBow {
 		addModifier("modifier-name", 8);
 	}
 	@Override
-	public boolean shoot(EntityShootBowEvent e, Arrow a, Player p, ItemStack i) {
+	public boolean shoot(EntityShootBowEvent event, Arrow arrow, Player shooter, ItemStack item) {
 		// TODO
 		return true;
 	}
 
 	@Override
-	public void hit(EntityDamageByEntityEvent e, Arrow a, Entity p, Player t) {
+	public void hit(EntityDamageByEntityEvent event, Arrow arrow, Entity hit, Player shooter) {
 		// TODO
 	}
 
 	@Override
-	public void land(Arrow a) {
+	public void land(Player shooter, Arrow arrow) {
 		// TODO
 	}
 }
