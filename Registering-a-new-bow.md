@@ -2,7 +2,7 @@ To register a new bow, you'll need to create a new class which extends the `Moar
 \
 Here is the class template:
 ```
-public class New_Bowextends MoarBow {
+public class New_Bow extends MoarBow {
 	public New_Bow() {
 		super("YOUR_BOW_ID", "Your Bow Name", new String[] { "This is your bow lore.", "Add as many lines as you wish." }, 0, 10, "explosion_normal", new String[] { "TNT,TNT,TNT", "TNT,BOW,TNT", "TNT,TNT,TNT" });
 
