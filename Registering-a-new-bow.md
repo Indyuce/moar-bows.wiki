@@ -1,4 +1,4 @@
-To register a new bow, you'll need to create a new class which extends the `MoarBow` class and register it while the plugin is **loading**.\
+To register a new bow, you'll need to create a new class which extends the `MoarBow` class and register it while the plugin is **loading**. You will also need to set MoarBows as a plugin dependency to make sure MoarBows loads first.\
 \
 Here is the class template:
 ```
@@ -26,7 +26,7 @@ public class New_Bow extends MoarBow {
 }
 ```
 \
-Using the main MoarBow constructor, you'll be defined your bow. The first argument is the Bow ID. This is the string you'll be using to get your bow using `/mi get <bow>`. The two **double** arguments are the bow durability and cooldown respectively. You can use the bow durability to give your custom bows different custom textures using the "Texture by durability" technique.\
+Using the main MoarBow constructor, you'll be defined your bow. The first argument is the Bow ID. This is the string you'll be using to get your bow using `/mb get <bow>`. The two **double** arguments are the bow durability and cooldown respectively. You can use the bow durability to give your custom bows different custom textures using the "Texture by durability" technique.\
 \
 The second to last argument is the bow particle effect. The last argument is its string-formatted crafting recipe.
 \
@@ -53,7 +53,7 @@ The `shoot` method returns a boolean. If you set it to **true**, the arrow will 
 Registering the bow is trivial: create a new instance of the class you just wrote and use the `register` method. **Important:** don't forget to do that in the `onLoad` of your plugin.
 ```
 public void onLoad() {
-	new New_Bow().register();
+	MoarBows.getBowManager().register(new New_Bow());
 }
 ```
 
