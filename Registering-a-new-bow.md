@@ -1,5 +1,4 @@
-To register a new bow, you'll need to create a new class which extends the `MoarBow` class and register it while the plugin is **loading**. You will also need to set MoarBows as a plugin dependency to make sure MoarBows loads first.\
-\
+To register a new bow, you'll need to create a new class which extends the `MoarBow` class and register it while the plugin is **loading**.\
 Here is the class template:
 ```
 public class New_Bow extends MoarBow {
@@ -57,4 +56,4 @@ public void onLoad() {
 }
 ```
 
-There you go, now head to plugin.yml and make sure your plugin has MoarBows as (soft) dependency so it loads after MoarBows. You should be good to go. The bow you created now behaves as a default bow: this means you can edit its values in the bows.yml config file once it's registered.
+There you go, now head to plugin.yml and **make sure your plugin has set MoarBows as (soft) dependency so it loads after MoarBows**. You should be good to go. The bow you created now behaves as a default bow: this means you can edit its display & internal values in the bows.yml config file once it's registered.
