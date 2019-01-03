@@ -9,18 +9,18 @@ public class New_Bow extends MoarBow {
 	}
 	@Override
 	public boolean shoot(EntityShootBowEvent event, Arrow arrow, Player shooter, ItemStack item) {
-		// TODO
+		// TODO when anarrow is shot from a custom bow
 		return true;
 	}
 
 	@Override
 	public void hit(EntityDamageByEntityEvent event, Arrow arrow, Entity hit, Player shooter) {
-		// TODO
+		// TODO when an arrow hits an entity
 	}
 
 	@Override
 	public void land(Player shooter, Arrow arrow) {
-		// TODO
+		// TODO when an arrow lands on the ground
 	}
 }
 ```
@@ -56,4 +56,5 @@ public void onLoad() {
 }
 ```
 
-There you go, now head to plugin.yml and **make sure your plugin has set MoarBows as (soft) dependency so it loads after MoarBows**. You should be good to go. The bow you created now behaves as a default bow: this means you can edit its display & internal values in the bows.yml config file once it's registered.
+There you go, now head to plugin.yml and **make sure your plugin has set MoarBows as (soft) dependency so it loads after MoarBows**. You should be good to go. The bow you created now behaves as a default bow: this means you can edit its display & internal values in the bows.yml config file once it's registered.\
+If you're doing a public add-on, you may want to let the modifiers editable by the server owner. If it is private, you may not need to make bow modifiers & juste hard code your values in the three methods.
