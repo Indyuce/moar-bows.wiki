@@ -5,3 +5,6 @@ This method also detects custom bows from MMOItems to which you gave a custom bo
 \
 \
 The `BowManager` class also features a method to get the collection of all registered custom bows which `BowManager#getBows()`.
+
+## MoarBowShootEvent
+You can listen to this event & cancel it to make players unable to use bows in certain conditions. Cancelling this event will **not** apply the bow cooldown nor effects. You can also make the player use a different bow using `MoarBowShootEvent#setBow(MoarBow)`
