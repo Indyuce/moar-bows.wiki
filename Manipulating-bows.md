@@ -1,5 +1,5 @@
 ## Getting the MoarBow instance from an item
-Bows are registered in a map that can be manipulated using the `BowManager` class. `MoarBows.getBowManager().get(ItemStack)` will return the corresponding `MoarBow` instance if the given itemStack is a custom bow. You can thus also use `MoarBows.getBowManager().get(ItemStack) != null` to check if an item is a custom bow.\
+Bows are registered in a map that can be manipulated using the `BowManager` class. `MoarBows.plugin.getBowManager().get(ItemStack)` will return the corresponding `MoarBow` instance if the given itemStack is a custom bow. You can thus also use `MoarBows.plugin.getBowManager().get(ItemStack) != null` to check if an item is a custom bow.\
 \
 The `BowManager` class also features a method to get the collection of all registered custom bows which `BowManager#getBows()`.
 
