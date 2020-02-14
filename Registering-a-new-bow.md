@@ -9,7 +9,7 @@ public class New_Bow extends MoarBow {
 	}
 	@Override
 	public boolean shoot(EntityShootBowEvent event, Arrow arrow, Player shooter, ItemStack item) {
-		// TODO when anarrow is shot from a custom bow
+		// TODO when an arrow is shot from a custom bow
 		return true;
 	}
 
